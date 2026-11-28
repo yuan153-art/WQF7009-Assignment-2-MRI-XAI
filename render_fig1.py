@@ -26,7 +26,7 @@ lines = [
     (GREY,  "Testing  Training"),
     ("", ""),
     (GREEN, "$ ls -d ~/xai-work/Brain-Tumor-Classification-DataSet"),
-    (GREY,  "/Users/yuan/xai-work/Brain-Tumor-Classification-DataSet"),
+    (GREY,  "~/xai-work/Brain-Tumor-Classification-DataSet"),
     ("", ""),
     (GREEN, "$ ls ~/xai-work/xai-series/data/brain_mri"),
     (GREY,  "testing  training"),
