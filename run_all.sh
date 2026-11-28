@@ -39,7 +39,7 @@ if [ -z "$PY" ]; then
 No python with torch / torchvision / captum found.
 Activate the assignment venv first, or pass it explicitly:
 
-  PY="/Users/yuan/Documents/UM S1课件/WQF7009 Explainable Artificial Intelligence XAI 可解释的人工智能技术/Assignment 2 XAI on MRI Data/.venv/bin/python" bash run_all.sh
+  PY=/path/to/.venv/bin/python bash run_all.sh
 EOF
   exit 1
 fi
@@ -49,7 +49,7 @@ echo "cwd    : $(pwd)"
 
 
 if [ ! -d "data/brain_mri/training" ] || [ ! -d "data/brain_mri/testing" ]; then
-  echo "data/brain_mri/ missing. Run this from xai-work/xai-series, not from the submission folder."
+  echo "data/brain_mri/ missing. Place the dataset under data/brain_mri/ in the repository root first."
   exit 1
 fi
 
