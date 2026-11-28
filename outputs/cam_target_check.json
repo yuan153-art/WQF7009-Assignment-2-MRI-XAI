@@ -1,0 +1,31 @@
+{
+  "case": "Case A",
+  "file": "glioma_tumor/image(69).jpg",
+  "label": "glioma_tumor",
+  "pred": "glioma_tumor",
+  "prob": 0.999999,
+  "target_layer": "features[29]",
+  "map_shape": [
+    224,
+    224
+  ],
+  "pred_map_peak_xy": [
+    88,
+    72
+  ],
+  "other_targets_vs_pred_map": {
+    "meningioma_tumor": {
+      "pearson_with_pred_map": -0.5127,
+      "top10pct_iou_with_pred_map": 0.0219
+    },
+    "no_tumor": {
+      "pearson_with_pred_map": -0.2304,
+      "top10pct_iou_with_pred_map": 0.0
+    },
+    "pituitary_tumor": {
+      "pearson_with_pred_map": -0.1179,
+      "top10pct_iou_with_pred_map": 0.0326
+    }
+  },
+  "note": "Same image, different target class. If the map barely changes, the attribution does not depend on the target."
+}

@@ -1,0 +1,76 @@
+{
+  "training": {
+    "n": 2870,
+    "mean_brightness": 45.74,
+    "median_brightness": 43.59,
+    "min_brightness": 9.77,
+    "max_brightness": 137.76,
+    "per_class": {
+      "glioma_tumor": {
+        "n": 826,
+        "mean": 35.46
+      },
+      "meningioma_tumor": {
+        "n": 822,
+        "mean": 46.01
+      },
+      "no_tumor": {
+        "n": 395,
+        "mean": 59.17
+      },
+      "pituitary_tumor": {
+        "n": 827,
+        "mean": 49.32
+      }
+    },
+    "resolution_top": {
+      "512x512": 2309,
+      "236x236": 46,
+      "225x225": 30,
+      "442x442": 15,
+      "256x256": 15,
+      "630x630": 14,
+      "350x350": 10,
+      "251x201": 8
+    },
+    "n_distinct_resolutions": 361,
+    "share_512": 0.8045
+  },
+  "testing": {
+    "n": 394,
+    "mean_brightness": 63.65,
+    "median_brightness": 63.79,
+    "min_brightness": 17.43,
+    "max_brightness": 137.76,
+    "per_class": {
+      "glioma_tumor": {
+        "n": 100,
+        "mean": 61.66
+      },
+      "meningioma_tumor": {
+        "n": 115,
+        "mean": 73.44
+      },
+      "no_tumor": {
+        "n": 105,
+        "mean": 55.71
+      },
+      "pituitary_tumor": {
+        "n": 74,
+        "mean": 62.41
+      }
+    },
+    "resolution_top": {
+      "236x236": 33,
+      "512x512": 32,
+      "225x225": 13,
+      "442x442": 7,
+      "554x554": 5,
+      "260x236": 4,
+      "251x236": 4,
+      "581x524": 3
+    },
+    "n_distinct_resolutions": 239,
+    "share_512": 0.0812
+  }
+}

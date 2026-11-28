@@ -1,0 +1,287 @@
+{
+  "testset_distribution": {
+    "n": 394,
+    "iou_percentiles": {
+      "p5": 0.0254,
+      "p25": 0.0438,
+      "p50": 0.0551,
+      "p75": 0.0711,
+      "p90": 0.087,
+      "p95": 0.1034,
+      "p99": 0.1246
+    },
+    "iou_min": 0.0089,
+    "iou_max": 0.2226,
+    "iou_mean": 0.0592,
+    "null_percentiles": {
+      "p5": 0.0439,
+      "p50": 0.0539,
+      "p95": 0.0635
+    },
+    "excess_mean": 0.0057,
+    "excess_share_positive": 0.5482,
+    "n_iou_ge_0110": 13
+  },
+  "Case A": {
+    "file": "image(69).jpg",
+    "label": "glioma_tumor",
+    "pred": "glioma_tumor",
+    "mask_size_lrp": 5018,
+    "mask_size_cam": 5018,
+    "intersection": 518,
+    "union": 9518,
+    "iou": 0.05442,
+    "iou_in_agreement_json": 0.05442319815087203,
+    "iou_matches_json": true,
+    "overlap_coefficient": 0.1032,
+    "null_iou": 0.04912095455100971,
+    "pearson": 0.0004454422576558501,
+    "centroid_lrp_row_col": [
+      119.1,
+      111.7
+    ],
+    "centroid_cam_row_col": [
+      74.9,
+      104.9
+    ],
+    "centroid_distance_px": 44.7,
+    "centroid_lrp_weighted_row_col": [
+      119.4,
+      112.0
+    ],
+    "centroid_cam_weighted_row_col": [
+      98.3,
+      114.4
+    ],
+    "argmax_lrp_row_col": [
+      126,
+      122
+    ],
+    "argmax_lrp_value": 3.9312,
+    "argmax_cam_row_col": [
+      72,
+      88
+    ],
+    "argmax_cam_value": 0.05636,
+    "display_ceiling_lrp_p99_smoothed": 0.028782,
+    "display_ceiling_cam_p995": 0.050851,
+    "cam_core_080": {
+      "n_pixels": 632,
+      "rows": [
+        39,
+        93
+      ],
+      "cols": [
+        79,
+        111
+      ],
+      "centroid_row_col": [
+        75.2,
+        93.1
+      ]
+    },
+    "cam_hot_p995_bbox": {
+      "n_pixels": 251,
+      "rows": [
+        67,
+        86
+      ],
+      "cols": [
+        84,
+        107
+      ]
+    },
+    "cam_half_max": {
+      "left": {
+        "value": 0.05636,
+        "row_col": [
+          72,
+          88
+        ]
+      },
+      "right": {
+        "value": 0.04415,
+        "row_col": [
+          71,
+          112
+        ]
+      }
+    },
+    "lrp_positive_mass_by_quarter": [
+      0.1371,
+      0.2643,
+      0.3565,
+      0.2422
+    ],
+    "lrp_positive_mass_left_right": [
+      0.4914,
+      0.5086
+    ],
+    "cam_mass_by_quarter": [
+      0.2997,
+      0.3718,
+      0.1136,
+      0.215
+    ],
+    "cam_mass_left_right": [
+      0.5039,
+      0.4961
+    ],
+    "lrp_mask_by_quarter": [
+      0.1648,
+      0.2688,
+      0.3226,
+      0.2437
+    ],
+    "lrp_mask_left_right": [
+      0.496,
+      0.504
+    ],
+    "cam_mask_by_quarter": [
+      0.3187,
+      0.6283,
+      0.0,
+      0.053
+    ],
+    "cam_mask_left_right": [
+      0.6566,
+      0.3434
+    ],
+    "iou_percentile_rank": 45.9,
+    "null_percentile_rank": 22.6,
+    "excess_over_null": 0.0053,
+    "excess_percentile_rank": 57.4,
+    "pearson_percentile_rank": 70.3
+  },
+  "Case B": {
+    "file": "image(44).jpg",
+    "label": "glioma_tumor",
+    "pred": "pituitary_tumor",
+    "mask_size_lrp": 5018,
+    "mask_size_cam": 5018,
+    "intersection": 991,
+    "union": 9045,
+    "iou": 0.10956,
+    "iou_in_agreement_json": 0.1095632946379215,
+    "iou_matches_json": true,
+    "overlap_coefficient": 0.1975,
+    "null_iou": 0.059093864279273225,
+    "pearson": 0.00043891282170521035,
+    "centroid_lrp_row_col": [
+      95.0,
+      119.4
+    ],
+    "centroid_cam_row_col": [
+      67.4,
+      138.3
+    ],
+    "centroid_distance_px": 33.5,
+    "centroid_lrp_weighted_row_col": [
+      72.0,
+      124.2
+    ],
+    "centroid_cam_weighted_row_col": [
+      68.6,
+      130.9
+    ],
+    "argmax_lrp_row_col": [
+      3,
+      159
+    ],
+    "argmax_lrp_value": 1.5727,
+    "argmax_cam_row_col": [
+      39,
+      103
+    ],
+    "argmax_cam_value": 0.04267,
+    "display_ceiling_lrp_p99_smoothed": 0.002951,
+    "display_ceiling_cam_p995": 0.034003,
+    "cam_core_080": {
+      "n_pixels": 243,
+      "rows": [
+        34,
+        44
+      ],
+      "cols": [
+        83,
+        111
+      ],
+      "centroid_row_col": [
+        39.3,
+        96.5
+      ]
+    },
+    "cam_hot_p995_bbox": {
+      "n_pixels": 251,
+      "rows": [
+        34,
+        44
+      ],
+      "cols": [
+        83,
+        112
+      ]
+    },
+    "cam_half_max": {
+      "left": {
+        "value": 0.04267,
+        "row_col": [
+          39,
+          103
+        ]
+      },
+      "right": {
+        "value": 0.03409,
+        "row_col": [
+          39,
+          112
+        ]
+      }
+    },
+    "lrp_positive_mass_by_quarter": [
+      0.5443,
+      0.1354,
+      0.1993,
+      0.121
+    ],
+    "lrp_positive_mass_left_right": [
+      0.4175,
+      0.5825
+    ],
+    "cam_mass_by_quarter": [
+      0.4331,
+      0.4491,
+      0.1122,
+      0.0056
+    ],
+    "cam_mass_left_right": [
+      0.3704,
+      0.6296
+    ],
+    "lrp_mask_by_quarter": [
+      0.3533,
+      0.2609,
+      0.1987,
+      0.1871
+    ],
+    "lrp_mask_left_right": [
+      0.4564,
+      0.5436
+    ],
+    "cam_mask_by_quarter": [
+      0.4922,
+      0.452,
+      0.0558,
+      0.0
+    ],
+    "cam_mask_left_right": [
+      0.2838,
+      0.7162
+    ],
+    "iou_percentile_rank": 96.4,
+    "null_percentile_rank": 85.5,
+    "excess_over_null": 0.0505,
+    "excess_percentile_rank": 95.2,
+    "pearson_percentile_rank": 69.8
+  }
+}

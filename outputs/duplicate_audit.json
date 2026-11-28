@@ -1,0 +1,49 @@
+{
+  "n_train": 2870,
+  "n_test": 394,
+  "n_groups": 166,
+  "n_files_in_groups": 403,
+  "n_groups_in_both_splits": 64,
+  "n_test_duplicated": 88,
+  "duplicated_test_by_class": {
+    "no_tumor": 88
+  },
+  "test_total_by_class": {
+    "glioma_tumor": 100,
+    "meningioma_tumor": 115,
+    "no_tumor": 105,
+    "pituitary_tumor": 74
+  },
+  "duplicated_share_by_class": {
+    "glioma_tumor": 0.0,
+    "meningioma_tumor": 0.0,
+    "no_tumor": 0.8381,
+    "pituitary_tumor": 0.0
+  },
+  "filename_prefixes": {
+    "gg": 826,
+    "m1": 199,
+    "m3": 246,
+    "m2": 177,
+    "m": 200,
+    "image": 781,
+    "8": 1,
+    "4": 1,
+    "5": 1,
+    "7": 1,
+    "6": 1,
+    "2": 1,
+    "3": 1,
+    "1": 1,
+    "p": 827
+  },
+  "prefix_count_total": 3264,
+  "n_distinct_prefixes": 15,
+  "example_duplicated_test_files": [
+    "no_tumor/image(10).jpg",
+    "no_tumor/image(100).jpg",
+    "no_tumor/image(101).jpg",
+    "no_tumor/image(102).jpg",
+    "no_tumor/image(103).jpg"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "captum_version": "0.8.0",
+  "library_default_rule_map": {
+    "MaxPool1d": "EpsilonRule",
+    "MaxPool2d": "EpsilonRule",
+    "MaxPool3d": "EpsilonRule",
+    "Conv2d": "EpsilonRule",
+    "AvgPool2d": "EpsilonRule",
+    "AdaptiveAvgPool2d": "EpsilonRule",
+    "Linear": "EpsilonRule",
+    "BatchNorm2d": "EpsilonRule",
+    "Addition_Module": "EpsilonRule"
+  },
+  "non_linear_layers": [
+    "Dropout",
+    "ReLU",
+    "Tanh"
+  ],
+  "rule_default_parameters": {
+    "EpsilonRule": {
+      "epsilon": 1e-09
+    },
+    "GammaRule": {
+      "gamma": 0.25,
+      "set_bias_to_zero": false
+    },
+    "Alpha1_Beta0_Rule": {
+      "set_bias_to_zero": false
+    }
+  },
+  "applied_in_report": {
+    "Conv2d": "GammaRule(gamma=0.25, set_bias_to_zero=True)",
+    "Linear": "Alpha1_Beta0_Rule(set_bias_to_zero=True)",
+    "MaxPool2d": "library default, unchanged",
+    "ReLU": "non-linear layer, relevance passes through"
+  },
+  "note": "Rules work by rewriting module weights. captum calls _restore_model when attribute() returns and puts the original weights back, so the rules must be attached again before every attribution call."
+}

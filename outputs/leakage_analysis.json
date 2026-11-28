@@ -1,0 +1,90 @@
+{
+  "all": {
+    "n": 394,
+    "accuracy": 0.7715736040609137,
+    "report": {
+      "glioma_tumor": {
+        "precision": 0.9411764705882353,
+        "recall": 0.32,
+        "f1-score": 0.47761194029850745,
+        "support": 100.0
+      },
+      "meningioma_tumor": {
+        "precision": 0.6858974358974359,
+        "recall": 0.9304347826086956,
+        "f1-score": 0.7896678966789668,
+        "support": 115.0
+      },
+      "no_tumor": {
+        "precision": 0.7342657342657343,
+        "recall": 1.0,
+        "f1-score": 0.8467741935483871,
+        "support": 105.0
+      },
+      "pituitary_tumor": {
+        "precision": 0.9836065573770492,
+        "recall": 0.8108108108108109,
+        "f1-score": 0.8888888888888888,
+        "support": 74.0
+      },
+      "accuracy": 0.7715736040609137,
+      "macro avg": {
+        "precision": 0.8362365495321136,
+        "recall": 0.7653113983548766,
+        "f1-score": 0.7507357298536875,
+        "support": 394.0
+      },
+      "weighted avg": {
+        "precision": 0.8194940089615036,
+        "recall": 0.7715736040609137,
+        "f1-score": 0.7443199752494679,
+        "support": 394.0
+      }
+    }
+  },
+  "dedup": {
+    "n": 306,
+    "accuracy": 0.7058823529411765,
+    "report": {
+      "glioma_tumor": {
+        "precision": 0.9411764705882353,
+        "recall": 0.32,
+        "f1-score": 0.47761194029850745,
+        "support": 100.0
+      },
+      "meningioma_tumor": {
+        "precision": 0.6858974358974359,
+        "recall": 0.9304347826086956,
+        "f1-score": 0.7896678966789668,
+        "support": 115.0
+      },
+      "no_tumor": {
+        "precision": 0.3090909090909091,
+        "recall": 1.0,
+        "f1-score": 0.4722222222222222,
+        "support": 17.0
+      },
+      "pituitary_tumor": {
+        "precision": 0.9836065573770492,
+        "recall": 0.8108108108108109,
+        "f1-score": 0.8888888888888888,
+        "support": 74.0
+      },
+      "accuracy": 0.7058823529411765,
+      "macro avg": {
+        "precision": 0.7299428432384074,
+        "recall": 0.7653113983548766,
+        "f1-score": 0.6570977370221464,
+        "support": 306.0
+      },
+      "weighted avg": {
+        "precision": 0.8203832774100513,
+        "recall": 0.7058823529411765,
+        "f1-score": 0.6940475741944034,
+        "support": 306.0
+      }
+    }
+  },
+  "leaked_count": 88,
+  "accuracy_gap": 0.06569125111973717
+}

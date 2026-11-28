@@ -1,0 +1,32 @@
+[
+  {
+    "case_id": "Case A",
+    "file": "image(69).jpg",
+    "label": "glioma_tumor",
+    "pred": "glioma_tumor",
+    "prob": 0.9999990463256836,
+    "target": "glioma_tumor",
+    "target_idx": 0,
+    "logit": 14.04458236694336,
+    "lrp_sum": 14.044580459594727,
+    "conservation_ratio": 0.9999998641932822,
+    "reason": "correct, high confidence",
+    "top10pct_iou": 0.05442319815087203,
+    "pearson": 0.0004454422576558501
+  },
+  {
+    "case_id": "Case B",
+    "file": "image(44).jpg",
+    "label": "glioma_tumor",
+    "pred": "pituitary_tumor",
+    "prob": 0.3758556544780731,
+    "target": "pituitary_tumor",
+    "target_idx": 3,
+    "logit": 0.9386903643608093,
+    "lrp_sum": 0.9386899471282959,
+    "conservation_ratio": 0.9999995555163563,
+    "reason": "misclassified case",
+    "top10pct_iou": 0.1095632946379215,
+    "pearson": 0.00043891282170521035
+  }
+]

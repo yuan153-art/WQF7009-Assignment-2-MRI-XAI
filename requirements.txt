@@ -1,0 +1,12 @@
+# Pinned to the environment the reported numbers were produced in.
+# Python 3.9.6 on macOS arm64 (MPS backend).
+torch==2.8.0
+torchvision==0.23.0
+captum==0.8.0
+
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+pillow
