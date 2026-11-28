@@ -1,0 +1,19 @@
+# Ignore OS and editor cruft
+.DS_Store
+.vscode/
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+
+# Dataset: download it, do not commit it (about 95 MB, and it is third party data)
+data/
+
+# Model checkpoints: about 512 MB each, regenerate with train_brainmri.py
+*.pth
+*.pt
+
+# Word lock files
+~$*
